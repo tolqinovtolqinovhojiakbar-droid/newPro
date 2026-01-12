@@ -1,0 +1,83 @@
+*{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    .container{
+        width: 100%;
+        padding: 20px;
+        display: flex;
+        flex-wrap: wrap;
+        margin-left: 250px;
+        margin-top: 50px;
+    }
+
+    .title-row{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 20px;
+    }
+
+    .title-row h2{
+        font-size: 32px;
+        font-weight: bold;
+    }
+
+    .view-all{
+        background: red;
+        color: white;
+        padding: 10px 22px;
+        font-size: 18px;
+        border-radius: 5px;
+        cursor: pointer;
+        margin-left: 440px;
+    }
+
+    .products{
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 25px;
+    }
+
+    .card{
+       box-shadow: 3px 2px 4px 1px;
+        border: 1px solid #ddd;
+        padding: 15px;
+        border-radius: 5px;
+        text-align: center;
+        position: relative;
+    }
+
+    .card img{
+        width: 160px;
+        height: 160px;
+        object-fit: contain;
+        margin-bottom: 15px;
+    }
+
+    .icons{
+        position: absolute;
+        right: 10px;
+        top: 10px;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        font-size: 20px;
+        color: #666;
+        cursor: pointer;
+    }
+
+    .price{
+        font-size: 20px;
+        font-weight: bold;
+        color: #e63946;
+    }
+
+    .old-price{
+        text-decoration: line-through;
+        color: #666;
+        margin-left: 5px;
+    }
+    
